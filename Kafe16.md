@@ -67,4 +67,9 @@ true → muncul teks: “Anda adalah member, dapatkan diskon 10% untuk setiap pe
 false → teks tersebut tidak muncul.
 5. Akan terjadi error saat kompilasi.
 Karena fungsi Menu() didefinisikan membutuhkan dua parameter, Java mewajibkan pemanggilan fungsi melampirkan dua argumen dengan tipe data yang sesuai.
-6. 
+6. Done
+7. Karena fungsi sudah dimodifikasi menjadi:
+Menu(String namaPelanggan, boolean isMember, String kodePromo)
+Maka pemanggilan yang benar adalah:
+Menu("Budi", true, "DISKON30");
+8. Ya, penggunaan parameter membuat program jauh lebih mudah dibaca, lebih fleksible, lebih rapi dan sebagainya
