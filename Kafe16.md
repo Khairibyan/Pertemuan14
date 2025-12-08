@@ -1,3 +1,4 @@
+PERCOBAAN 1
 Pertanyaan
 1. Apakah fungsi tanpa parameter selalu harus bertipe void?
 2. Apakah daftar menu pada program kafe dapat ditampilkan tanpa menggunakan fungsi
@@ -25,3 +26,45 @@ Reusable — fungsi Menu() dapat dipanggil berulang kali di berbagai bagian prog
 -Eksekusi berpindah ke fungsi Menu().
 -Fungsi Menu() menampilkan daftar menu ke layar.
 -Setelah selesai, eksekusi kembali lagi ke fungsi main() untuk melanjutkan instruksi berikutnya.
+
+PERCOBAAN 2
+Pertanyaan
+1. Apakah kegunaan parameter di dalam fungsi?
+2. Jelaskan mengapa pada percobaan ini fungsi Menu() menggunakan parameter
+namaPelanggan dan isMember?
+3. Apakah parameter sama dengan variabel? Jelaskan.
+4. Jelaskan bagaimana cara kerja parameter isMember pada fungsi Menu(). Apa
+perbedaan output ketika isMember bernilai true dan ketika false?
+5. Apa yang akan terjadi jika memanggil fungsi Menu() tanpa menyertakan parameter
+namaPelanggan dan isMember?
+6. Modifikasi kode di atas dengan menambahkan parameter baru kodePromo (String).
+Jika kodePromo adalah "DISKON50", tampilkan berikan diskon 50%. Jika kodePromo
+adalah "DISKON30", tampilkan berikan diskon 30%. Jika tidak ada kode promo yang
+berlaku, tampilkan kode invalid.
+7. Berdasarkan fungsi Menu() di atas, jika nama pelanggan adalah "Budi", pelanggan
+tersebut member, dan menggunakan kode promo "DISKON30", tuliskan satu baris
+perintah pemanggilan fungsi menu yang benar.
+8. Menurut Anda, apakah penggunaan parameter namaPelanggan dan isMember
+pada fungsi Menu() membuat program lebih mudah dibaca dan dikembangkan
+dibandingkan jika nilai-nilai tersebut ditulis langsung di dalam fungsi tanpa parameter?
+Jelaskan alasan Anda.
+
+Jawaban :
+1. untuk mengirimkan data dari luar fungsi ke dalam fungsi.
+Dengan parameter, fungsi dapat menerima nilai yang berbeda-beda setiap kali dipanggil sehingga lebih fleksibel dan tidak bergantung pada nilai yang ditulis secara langsung di dalam fungsi.
+2. Fungsi Menu() menggunakan parameter:
+namaPelanggan → agar bisa menampilkan nama pelanggan yang sedang dilayani.
+isMember → agar fungsi dapat menampilkan informasi diskon khusus jika pelanggan merupakan member.
+3. Parameter sedikit mirip dengan variable namun tidak sama, Parameter merupakan variabel khusus yang:
+dideklarasikan di dalam tanda kurung fungsi,
+digunakan untuk menerima input dari pemanggil fungsi,
+nilainya ditentukan saat fungsi dipanggil.
+Variabel biasa hanya digunakan di dalam fungsi tanpa nilai dari luar.
+4. Jika isMember = true, maka program menampilkan pesan diskon member.
+Jika isMember = false, maka pesan tersebut tidak ditampilkan.
+Perbedaan output:
+true → muncul teks: “Anda adalah member, dapatkan diskon 10% untuk setiap pembelian!”
+false → teks tersebut tidak muncul.
+5. Akan terjadi error saat kompilasi.
+Karena fungsi Menu() didefinisikan membutuhkan dua parameter, Java mewajibkan pemanggilan fungsi melampirkan dua argumen dengan tipe data yang sesuai.
+6. 
